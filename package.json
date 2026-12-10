@@ -112,6 +112,7 @@
     "clean-package": "^2.2.0",
     "commitlint": "^19.7.1",
     "concurrently": "^9.1.2",
+    "conventional-changelog-gitmoji-config": "^1.5.2",
     "cross-env": "^7.0.3",
     "dumi": "^2.4.17",
     "dumi-theme-lobehub": "^1.15.0",
